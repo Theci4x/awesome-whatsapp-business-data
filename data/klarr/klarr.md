@@ -5,4 +5,4 @@ Paid monthly subscription (29 to 59 EUR excl. VAT/month). Free trial without car
 ## Links
 
 - Website:
- <https://www.klarr.net/en>
+ <https://www.klarr.net/en
